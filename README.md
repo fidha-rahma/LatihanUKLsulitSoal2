@@ -1,0 +1,1 @@
+menggunakan integer baris dan ineteger kolom lalu memasukkan jumlah baris matriks dan kolom matriks,menggunakan perulangan for dan jka di run program akan memunculkan matriks-matriks dari [0] [1] hingga seterusnya
